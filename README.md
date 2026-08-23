@@ -1,70 +1,80 @@
-# Getting Started with Create React App
+# 🌐 Moumna Tariq — Personal Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Welcome to my personal portfolio repository! This project showcases my skills, projects, and journey as a Software Engineering student and developer.
 
-## Available Scripts
+## 👩‍💻 About Me
 
-In the project directory, you can run:
+I'm a Software Engineering student interested in building modern, responsive, and user-friendly web and mobile applications.
 
-### `npm start`
+I enjoy working on real-world projects and exploring technologies that help turn ideas into practical software solutions.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠️ Technologies & Tools
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+* React
+* JavaScript
+* HTML5
+* CSS3
+* Responsive Web Design
+* Git & GitHub
+* Visual Studio Code
 
-### `npm test`
+## 🚀 Featured Projects
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🍱 FRAD — Food Rescue & Donation App
 
-### `npm run build`
+A Flutter and Firebase-based mobile application designed to help reduce food waste by connecting food providers with customers and donation opportunities.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+**Technologies:** Flutter, Dart, Firebase Authentication, Cloud Firestore
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 🌐 Learnify Website
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+A web development project focused on creating a modern and user-friendly learning platform interface.
 
-### `npm run eject`
+**Technologies:** HTML, CSS, JavaScript
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 📱 Mobile Application Projects
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+A collection of mobile application projects developed to explore mobile UI design, application logic, and backend integration.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+**Technologies:** Flutter, Dart, Firebase
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## ✨ Portfolio Features
 
-## Learn More
+* Responsive design
+* Modern user interface
+* About Me section
+* Skills and technologies
+* Project showcase
+* Contact information
+* Social media links
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 💻 Getting Started
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+To run this project locally:
 
-### Code Splitting
+```bash
+git clone https://github.com/moumnatariq7/moumna-portfolio.git
+cd moumna-portfolio
+npm install
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+The application will run locally at:
 
-### Analyzing the Bundle Size
+```text
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 📁 Project Purpose
 
-### Making a Progressive Web App
+This portfolio was created to showcase my development work, technical skills, academic projects, and continuous learning journey.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 📬 Connect With Me
 
-### Advanced Configuration
+* 💼 LinkedIn: Add your LinkedIn profile link
+* 🐙 GitHub: https://github.com/moumnatariq7
+* 🌐 Portfolio: Add your live portfolio link
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+⭐ If you find this project interesting, feel free to explore the repository and my other projects.
