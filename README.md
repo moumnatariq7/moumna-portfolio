@@ -71,9 +71,9 @@ This portfolio was created to showcase my development work, technical skills, ac
 
 ## 📬 Connect With Me
 
-* 💼 LinkedIn: Add your LinkedIn profile link
+* 💼 LinkedIn: https://www.linkedin.com/in/moumna-tariq-094948389/
 * 🐙 GitHub: https://github.com/moumnatariq7
-* 🌐 Portfolio: Add your live portfolio link
+
 
 ---
 
