@@ -58,7 +58,7 @@ function Navbar() {
       </ul>
 
       <a
-        href="https://github.com/MoumnaTariq"
+        href="https://github.com/moumnatariq7"
         target="_blank"
         rel="noreferrer"
         className="github-btn"
